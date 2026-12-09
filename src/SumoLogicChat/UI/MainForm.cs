@@ -17,12 +17,12 @@ public sealed class MainForm : Form
     private CancellationTokenSource? _cts;
 
     private readonly ListBox _list = new() { Dock = DockStyle.Fill, DrawMode = DrawMode.OwnerDrawFixed, ItemHeight = 46, BorderStyle = BorderStyle.None, IntegralHeight = false };
-    private readonly Button _newBtn = new() { Text = "＋  New chat", Dock = DockStyle.Top, Height = 40, FlatStyle = FlatStyle.Flat };
+    private readonly Button _newBtn = new() { Text = "+  New chat", Dock = DockStyle.Top, Height = 40, FlatStyle = FlatStyle.Flat };
     private readonly Button _renameBtn = new() { Text = "Rename", Dock = DockStyle.Fill };
     private readonly Button _deleteBtn = new() { Text = "Delete", Dock = DockStyle.Fill };
     private readonly ComboBox _providerBox = new() { DropDownStyle = ComboBoxStyle.DropDownList, Width = 210 };
     private readonly ComboBox _modelBox = new() { DropDownStyle = ComboBoxStyle.DropDown, Width = 250 };
-    private readonly Button _settingsBtn = new() { Text = "⚙ Settings", AutoSize = true };
+    private readonly Button _settingsBtn = new() { Text = "Settings", AutoSize = true };
     private readonly Button _exportBtn = new() { Text = "Export…", AutoSize = true };
     private readonly WebView2 _web = new() { Dock = DockStyle.Fill };
     private readonly TextBox _input = new() { Multiline = true, Dock = DockStyle.Fill, ScrollBars = ScrollBars.Vertical, Font = new Font("Segoe UI", 10.5f) };
@@ -96,7 +96,7 @@ public sealed class MainForm : Form
         foreach (var b in new[] { _settingsBtn, _exportBtn })
         {
             b.AutoSize = false;
-            b.Size = new Size(b == _settingsBtn ? 104 : 84, 25);
+            b.Size = new Size(b == _settingsBtn ? 96 : 84, 28);
             b.FlatStyle = FlatStyle.Flat;
             b.BackColor = Color.White;
             b.FlatAppearance.BorderColor = Color.FromArgb(205, 209, 224);
